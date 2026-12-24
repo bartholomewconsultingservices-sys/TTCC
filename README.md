@@ -4,27 +4,27 @@ Tony’s Track Car Club (TTCC) serves Mid-Atlantic drivers attending high-perfor
 
 ## Who TTCC serves
 
-1. **The first-time driver.** They’ve never been to a track day and don’t know anyone in the paddock. The $50 membership gives them a way to meet drivers at a group event and ask what to expect. When they’re ready for their first weekend, they already have familiar faces to look for.
-2. **The intermediate driver planning a bigger trip.** They’ve run local events at Summit Point and want to take their own car to Watkins Glen International (WGI) or Virginia International Raceway (VIR). An event pass lets them choose how much paddock support they want for that weekend. They can also request the trailer spot before planning the drive.
-3. **The veteran who wants to arrive fresh.** They know how to load a trailer and manage a track weekend. They also know what it feels like to tow home after the last session. With an event pass and a confirmed round-trip transport reservation, TTCC handles the car while they travel separately, arrive ready to drive, and enjoy an easier trip home.
+1. **The first-time driver.** They’ve never been to a track day and don’t know anyone in the paddock. The $50 membership gives them a way to meet drivers at a group event and ask what to expect. When they’re ready for their first event, they already have familiar faces to look for.
+2. **The intermediate driver planning a bigger trip.** They’ve run local events at Summit Point and want to take their own car to Watkins Glen International (WGI) or Virginia International Raceway (VIR). An event pass lets them choose how much paddock support they want for that event. They can also request the trailer spot before planning the drive.
+3. **The veteran who wants to arrive fresh.** They know how to load a trailer and manage a track event. They also know what it feels like to tow home after the last session. With an event pass and a confirmed round-trip transport reservation, TTCC handles the car while they travel separately, arrive ready to drive, and enjoy an easier trip home.
 
 ## Join the club for $50
 
-Tier 1 is club membership. The $50 joining fee gives a member access to the TTCC Monthly Newsletter, club group events, and the option to purchase track-day support passes. A member can participate in the club without buying a pass. Trackside services and car transport require a separate event pass.
+Tier 1 is club membership. The one-time $50 lifetime membership fee gives a member access to the TTCC Monthly Newsletter, club group events, and the option to purchase track-day support passes. A member can participate in the club without buying a pass. Trackside services and car transport require a separate event pass.
 
 ## Choose a pass for a specific event
 
-After joining, a member chooses a weekend and buys the level of support they want for that event. They can choose a different pass the next time they attend. Pricing for the event passes is still to be set.
+After joining, a member chooses an event and buys the level of support they want for that event. They can choose a different pass the next time they attend. Pricing for the event passes is still to be set.
 
 | Level | Purchase | Included support |
 | --- | --- | --- |
-| Tier 1 · Club Member | $50 to join | Monthly newsletter, group events, and eligibility to purchase event passes. |
-| Livery Pass · On-site car care | Separately priced event pass | The member brings their own car. Between sessions, TTCC provides light exterior cleanup and checks tire pressures, fluid levels, and lug nuts. No trailer slot is required or included. |
+| Tier 1 · Club Member | $50 once for lifetime membership | Monthly newsletter, group events, and eligibility to purchase event passes. |
+| Livery Pass · On-site car care | Starting at $325 per track event | The member brings their own car. Between sessions, TTCC provides light exterior cleanup and checks tire pressures, fluid levels, and lug nuts. TTCC also refuels the car with member-supplied fuel where venue rules allow. TTCC-supplied fuel costs an additional $5.25 per gallon. No trailer slot is required or included. |
 | Tier 2 · Paddock | Separately priced event pass | Reservable shaded parking, tent seating, water, and Gatorade. Members can request door-to-track transport. |
 | Tier 3 · Trackside | Separately priced event pass | Paddock benefits plus between-session tire-pressure, fluid, and lug-nut checks, light detailing, and vehicle refueling with member-supplied fuel. |
 | Tier 4 · Full Support | Separately priced event pass | Trackside benefits plus scheduled pit-lane tire service where permitted and amateur photos and video during designated sessions. |
 
-For example, a driver could pay $50 to join, attend a club gathering, then buy a Trackside pass for Summit Point. For a later VIR weekend, that same member could choose a Paddock pass and bring their own car.
+For example, a driver could pay $50 to join, attend a club gathering, then buy a Trackside pass for Summit Point. For a later VIR event, that same member could choose a Paddock pass and bring their own car.
 
 ## Reservations and implementation
 

@@ -11,3 +11,73 @@ body{background-image:url('carbon-twill.png');background-size:24px 24px;backgrou
 #booking label {display:block;margin:1rem 0}
 #booking input,#month {display:block;padding:.55rem;font:inherit;max-width:100%;box-sizing:border-box}
 #booking {margin-bottom:2rem}
+
+.cols article:has(.pass-link){position:relative}.pass-link::after{content:"";position:absolute;inset:0}.pass-link:focus-visible::after{outline:2px solid currentColor;outline-offset:2px}
+
+.pass-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  padding-top: 2rem;
+}
+.pass-photo {
+  border-bottom: 4px solid #ff8551;
+  overflow: hidden;
+}
+.pass-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+.pass-layout > .section { margin: 0; padding-top: 1rem; }
+@media (min-width: 761px) {
+  .pass-photo { grid-column: 2; grid-row: 1; }
+  .pass-layout > .section { grid-column: 1; grid-row: 1; }
+}
+@media (max-width: 760px) {
+  .pass-layout { grid-template-columns: 1fr; gap: 1rem; }
+  .pass-photo img { aspect-ratio: 2 / 1; }
+}
+
+.tracks-layout {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;align-items:center}
+.track-gallery {margin:2rem 0;background:#1c252e;border-bottom:4px solid #ff8551}
+.track-gallery figure {margin:0}
+.track-gallery img {display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.track-gallery figcaption,.track-controls {padding:.75rem 1rem}
+.track-controls button {font:inherit;color:inherit;background:#242c35;border:1px solid #717980;padding:.4rem .75rem;margin-right:.4rem;cursor:pointer}
+@media(max-width:760px){.tracks-layout{grid-template-columns:1fr;gap:0}}
+
+.track-gallery { position:relative; border-bottom:0; }
+.track-gallery figure a { display:block; }
+.track-controls:not(:focus-within) {
+  position:absolute; width:1px; height:1px; overflow:hidden;
+  clip-path:inset(50%); padding:0;
+}
+.track-controls:focus-within { position:absolute; bottom:0; background:#1c252e; }
+.issue {padding-top:2rem}
+.issue article {max-width:48rem;margin:3rem auto;padding:1.5rem 0;border-top:1px solid #535a60}
+.issue article p {max-width:70ch}
+.issue figure {margin:1.5rem 0}
+.issue img {width:100%;max-height:29rem;object-fit:contain;background:#111820;display:block}
+.issue figcaption {font-size:.9rem;color:#ccd1d3;margin-top:.5rem}
+.issue nav {flex-wrap:wrap}
+
+/* Use the monitor's width before reducing the scale of a dense page. */
+@media (min-width: 761px) {
+  .screen-page {width:100vw;margin-inline:auto;display:flow-root}
+  .screen-page :is(header,main,.subheader) {max-width:1440px;padding-inline:4%}
+  .screen-page :is(header,main,footer) {padding-block:clamp(8px,1.4vh,18px)}
+  .screen-page section {padding-block:clamp(10px,2vh,24px)}
+  .screen-page .cols {grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 24px;margin-top:14px}
+  .screen-page .cols article {padding-block:10px}
+  .screen-page .cols h2,.screen-page .cols h3 {font-size:clamp(1.3rem,2vw,2rem)}
+  .screen-page :is(h1,h2,h3,p) {margin-bottom:.65em}
+  .screen-page .pass-photo img {max-height:64vh}
+  .screen-page .hero {min-height:0}
+  .screen-page details {padding-block:8px}
+}
+
+.gallery-link {padding:1rem;background:#1c252e}
+.gallery-link a {color:#ffab86}
