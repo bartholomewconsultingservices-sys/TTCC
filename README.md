@@ -1,6 +1,6 @@
 # Tony’s Track Car Club
 
-Tony’s Track Car Club (TTCC) serves Mid-Atlantic drivers attending high-performance driver education (HPDE) events. Joining the club and buying track-day support are two separate purchases.
+Tony’s Track Car Club (TTCC) serves Mid-Atlantic drivers attending high-performance driver education (HPDE) events. Joining the club to request support at your next HPDE Event.  
 
 ## Who TTCC serves
 
