@@ -1,43 +1,35 @@
 # Tony’s Track Car Club
 
-Tony’s Track Car Club (TTCC) serves Mid-Atlantic drivers attending high-performance driver education (HPDE) events. Joining the club to request support at your next HPDE Event.  
+Tony’s Track Car Club (TTCC) helps drivers get to Mid-Atlantic high-performance driver education (HPDE) events and make the most of their time on track. As a club member, you can request an Event Support Pass for the track days you choose. Depending on your pass, you can reserve vehicle transport, park under the TTCC paddock tent, or get hands-on help with tire pressures and refueling between sessions. Full Support also offers scheduled pit-lane tire service during sessions where the organizer permits it.
 
-## Who TTCC serves
+[Join the club](dist/membership.html) to request support for your next track day.
 
-1. **The first-time driver.** They’ve never been to a track day and don’t know anyone in the paddock. The $50 membership gives them a way to meet drivers at a group event and ask what to expect. When they’re ready for their first event, they already have familiar faces to look for.
-2. **The intermediate driver planning a bigger trip.** They’ve run local events at Summit Point and want to take their own car to Watkins Glen International (WGI) or Virginia International Raceway (VIR). An event pass lets them choose how much paddock support they want for that event. They can also request the trailer spot before planning the drive.
-3. **The veteran who wants to arrive fresh.** They know how to load a trailer and manage a track event. They also know what it feels like to tow home after the last session. With an event pass and a confirmed round-trip transport reservation, TTCC handles the car while they travel separately, arrive ready to drive, and enjoy an easier trip home.
+## How membership works
 
-## Join the club for $50
+The **$50 one-time fee** gives you lifetime access to club gatherings, the TTCC Monthly Newsletter, and the option to purchase Event Support Passes. Come to a cars-and-coffee meet or a group event as soon as you join. When you have a track date in mind, choose the support you want for that particular trip.
 
-Tier 1 is club membership. The one-time $50 lifetime membership fee gives a member access to the TTCC Monthly Newsletter, club group events, and the option to purchase track-day support passes. A member can participate in the club without buying a pass. Trackside services and car transport require a separate event pass.
+## Choose your Event Support Pass
 
-## Choose a pass for a specific event
-
-After joining, a member chooses an event and buys the level of support they want for that event. They can choose a different pass the next time they attend. Pricing for the event passes is still to be set.
-
-| Level | Purchase | Included support |
+| If you want to… | Choose | Starting rate |
 | --- | --- | --- |
-| Tier 1 · Club Member | $50 once for lifetime membership | Monthly newsletter, group events, and eligibility to purchase event passes. |
-| Livery Pass · On-site car care | Starting at $325 per track event | The member brings their own car. Between sessions, TTCC provides light exterior cleanup and checks tire pressures, fluid levels, and lug nuts. TTCC also refuels the car with member-supplied fuel where venue rules allow. TTCC-supplied fuel costs an additional $5.25 per gallon. No trailer slot is required or included. |
-| Tier 2 · Paddock | Separately priced event pass | Reservable shaded parking, tent seating, water, and Gatorade. Members can request door-to-track transport. |
-| Tier 3 · Trackside | Separately priced event pass | Paddock benefits plus between-session tire-pressure, fluid, and lug-nut checks, light detailing, and vehicle refueling with member-supplied fuel. |
-| Tier 4 · Full Support | Separately priced event pass | Trackside benefits plus scheduled pit-lane tire service where permitted and amateur photos and video during designated sessions. |
+| Bring your own car and get help between sessions | [Livery Pass](dist/livery-pass.html) for light exterior detailing, tire-pressure, fluid and lug-nut checks, and refueling with supplied fuel where permitted. | $325 per staffed track day |
+| Have a shaded spot for your car and a chair between runs | [Paddock Pass](dist/paddock-pass.html) for tent access, water, Gatorade and the option to request transport. | $720 per staffed track day |
+| Spend your session breaks reviewing laps while someone looks after the car | [Trackside Pass](dist/trackside-pass.html) adds tire-pressure, fluid and lug-nut checks, light detailing and refueling to Paddock support. | $875 per staffed track day |
+| Get support during designated sessions as well as in the paddock | [Full Support Pass](dist/full-support-pass.html) adds organizer-permitted pit-lane tire service and amateur photos and video to Trackside support. | $1,100 per staffed track day |
+| Get support at the drag strip | [Drag Strip Support Pass](dist/drag-strip-pass.html) offers Test & Tune for up to four staffed hours or Race Day for up to eight. Confirm overtime when booking. | $325 for Test & Tune or $720 for Race Day |
 
-For example, a driver could pay $50 to join, attend a club gathering, then buy a Trackside pass for Summit Point. For a later VIR event, that same member could choose a Paddock pass and bring their own car.
+Road-course passes are priced by **staffed day**. One day of Paddock support at Dominion starts at $720. Three staffed days at Watkins Glen start at $2,160 at the same level. Both figures cover the pass itself. Request and confirm trailer service separately.
 
-## Reservations and implementation
+## Plan a track day
 
-Trailer bookings are first come, first served, with one member car per slot and no overlapping transport reservations. Livery bookings use on-site service time only and are subject to staff availability. Purchasing a pass and confirming trailer space are separate steps. A confirmed transport reservation covers pickup, track drop-off, and the return trip.
+1. Choose your event and enter the dates, venue and host organization in the [TTCC Club Calendar](dist/calendar.html). Register for driving sessions directly with the organizer.
+2. Select your pass and the days you need support. If you want transport, request the trailer when you plan the trip. TTCC has one trailer spot and confirms it first come, first served. A pass purchase alone does not reserve it.
+3. With transport confirmed, TTCC coordinates pickup, track drop-off and the return trip. If you bring your own car, meet TTCC in the paddock. On-site support depends on staffing for that date.
 
-The current website shows membership benefits, pass descriptions, a calendar preview, and FAQs. Enrollment, payments, pass purchases, and trailer booking are planned features. When implementing checkout, require membership before selling an event pass and associate each pass with its event. Display the joining fee and event-pass price separately.
+## Who you’ll meet in the paddock
 
-Pass prices, membership renewal terms, and how event-organizer registration is handled remain open decisions.
+- **The first-time driver** meets club members at Katie’s Cars & Coffee before their first HPDE and has a familiar tent to look for at the circuit.
+- **The driver ready for a longer trip** has run Summit Point and wants to try Watkins Glen or VIR. They can compare staffed days and confirm a trailer slot before committing to the trip.
+- **The experienced driver** knows what towing home feels like after a full day on track. With round-trip transport confirmed, they can travel separately, arrive rested and leave the return tow to TTCC.
 
-## Calendar data sources
-
-The [MotorsportReg Developer API](https://api.motorsportreg.com/) is a prospective source for event dates, venues, and host organizations. Members currently enter event details in the TTCC Club Calendar. TTCC’s shared reservation database controls availability and blocks booked dates.
-
-## Reservation confirmations
-
-A newly confirmed date triggers an organizer notification to antoinebarholomew@gmail.com. Set RESEND_API_KEY and TTCC_EMAIL_FROM (a verified sender) as hosted runtime variables to enable automatic email. When automatic sending is unavailable, the member sees a prefilled email link and must send the message. Either way the booking remains saved. A conflicting date never triggers another confirmation.
+Our [road-course venues](dist/tracks-serviced.html) include Virginia International Raceway, Watkins Glen International, Summit Point Motorsports Park, Dominion Raceway and New Jersey Motorsports Park. Explore [club events](dist/events.html), read the [newsletter](dist/newsletter.html), or visit the [FAQ](dist/faq.html) for tow equipment, passenger release and Bad Day Clause details.
