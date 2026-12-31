@@ -4,9 +4,15 @@ Tony’s Track Car Club (TTCC) helps drivers get to Mid-Atlantic high-performanc
 
 [Join the club](dist/membership.html) to request support for your next track day.
 
+## Tony's Track Car Club Supports Drivers at All Levels
+
+- **The first-time driver** who's ready for their first HPDE event and want support from TTCC to get there.
+- **The experienced driver ready for a longer trip** has run Summit Point and wants to try Watkins Glen or VIR. They can compare staffed days and confirm a trailer slot before committing to the trip.
+- **The veteran driver** knows the most difficult part of getting on track is traveling multiple hours the day before, and what towing home feels like after a full day on track. With round-trip transport confirmed, they can arrive rested and leave the return tow to TTCC.
+
 ## How membership works
 
-The **$50 one-time fee** gives you lifetime access to club gatherings, the TTCC Monthly Newsletter, and the option to purchase Event Support Passes. Come to a cars-and-coffee meet or a group event as soon as you join. When you have a track date in mind, choose the support you want for that particular trip.
+The **$50 one-time fee** gives you lifetime access to club gatherings, the TTCC Monthly Newsletter, and the option to request Event Support Passes. Come to a cars-and-coffee meet or a group event as soon as you join. When you have a track date in mind, choose the support you want for that particular trip.
 
 ## Choose your Event Support Pass
 
@@ -26,10 +32,5 @@ Road-course passes are priced by **staffed day**. One day of Paddock support at 
 2. Select your pass and the days you need support. If you want transport, request the trailer when you plan the trip. TTCC has one trailer spot and confirms it first come, first served. On-site support depends on staffing for that date.
 3. With transport confirmed, TTCC coordinates pickup, track drop-off and the return trip. If you bring your own car, meet TTCC in the paddock. 
 
-## Tony's Track Car Club Supports Drivers at All Levels
-
-- **The first-time driver** who's ready for their first HPDE event and want support from TTCC to get there.
-- **The experienced driver ready for a longer trip** has run Summit Point and wants to try Watkins Glen or VIR. They can compare staffed days and confirm a trailer slot before committing to the trip.
-- **The veteran driver** knows the most difficult part of getting on track is traveling multiple hours the day before, and what towing home feels like after a full day on track. With round-trip transport confirmed, they can arrive rested and leave the return tow to TTCC.
 
 Our [road-course venues](dist/tracks-serviced.html) include Virginia International Raceway, Watkins Glen International, Summit Point Motorsports Park, Dominion Raceway and New Jersey Motorsports Park. Explore [club events](dist/events.html), read the [newsletter](dist/newsletter.html), or visit the [FAQ](dist/faq.html) for tow equipment, passenger release and Bad Day Clause details.
